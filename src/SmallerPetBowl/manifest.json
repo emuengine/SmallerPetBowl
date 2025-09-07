@@ -1,0 +1,10 @@
+{
+    "Name": "Smaller Pet Bowl CS",
+    "Author": "EmuEngine",
+    "Version": "1.0.0",
+    "Description": "?",
+    "UniqueID": "EmuEngine.SmallerPetBowlCS",
+    "EntryDll": "SmallerPetBowlCS.dll",
+    "MinimumApiVersion": "4.1.0",
+    "UpdateKeys": []
+}
